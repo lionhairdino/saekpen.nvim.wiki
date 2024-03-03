@@ -11,3 +11,8 @@
 위와 같은 편집 결과를 `Y`로 클립보드에 복사한 후 디스코드에서 붙여 넣기 하면 아래 결과를 얻습니다.
 ![saekpen_discord](https://github.com/lionhairdino/saekpen.nvim/assets/61452610/aedaa8fb-4642-4b17-86d0-c1cef67a7c1c)\
 디스코드의 ANSI 배경색 지원이 스펙에서 제시하는 색과 차이가 있어 위와 같이 변환하도록 만들었습니다.
+
+- 별도의 파일을 이용하지 않고, 데이터를 출력하도록 만들어 유연성을 높였습니다.
+![saekpen_data](https://github.com/lionhairdino/saekpen.nvim/assets/61452610/257aee8b-a818-4498-aea2-152490dbee69)
+
+
